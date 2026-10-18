@@ -1,16 +1,41 @@
-## Hi there 👋
+# Thales Kinjo
 
-<!--
-**ThalesKinjo/ThalesKInjo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de software e estudante de Engenharia de Software na UFMS.
+Trabalho com rastreamento de frotas, telemetria IoT e monitoramento de
+saneamento: recebo dados de GPS e sensores em tempo real e os transformo em
+APIs e painéis de operação.
 
-Here are some ideas to get you started:
+### O que faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Ingestão de telemetria**: recepção de dados de rastreadores via UDP e MQTT,
+  processando grande volume de forma contínua
+- **Backend e APIs**: serviços em Node.js e Go, com autenticação, controle de
+  acesso e auditoria
+- **Dados geoespaciais**: consultas e agregações temporais em PostgreSQL/PostGIS
+- **Frontend**: painéis e mapas de operação em Next.js e React
+- **Infraestrutura**: serviços em containers na AWS
+
+### Projetos
+
+- **SIGEAMB**: sistema de gestão e qualidade para laboratório de análises
+  ambientais, desenvolvido em PHP para o NES (Núcleo de Engenharia de Software)
+  da UFMS. Sou coautor do software, registrado no INPI sob o nº
+  BR512026006111-3 (2026).
+
+### Formação
+
+- **Engenharia de Software**, Universidade Federal de Mato Grosso do Sul (UFMS), em andamento
+
+### Stack
+
+- **Linguagens:** JavaScript, TypeScript, Go, Java, PHP
+- **Backend:** Node.js (Fastify), Spring Boot
+- **Frontend:** React, Next.js, Tailwind CSS, Angular
+- **Dados:** PostgreSQL / PostGIS, MongoDB
+- **Mensageria e IoT:** MQTT (EMQX), Kafka, SQS
+- **Infra:** AWS (ECS), Docker
+
+### Contato
+
+- LinkedIn: https://www.linkedin.com/in/thaleskinjo/
+- Email: thales_kinjo@ufms.br
