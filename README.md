@@ -1,8 +1,7 @@
 # Thales Kinjo
 
 Desenvolvedor de software Full Stack e estudante de Engenharia de Software na UFMS.
-Trabalho com rastreamento de frotas, telemetria IoT e monitoramento de
-saneamento: recebo dados de GPS e sensores em tempo real e os transformo em
+Trabalho com rastreamento de frotas e telemetria IoT: recebo dados de GPS e sensores em tempo real e os transformo em
 APIs e painéis de operação.
 
 ### O que faço
