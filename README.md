@@ -10,7 +10,7 @@
   <a href="https://github.com/ThalesKinjo?tab=repositories">Repositórios</a>
 </p>
 
-# Thales Kinjo
+# Oi, eu sou o Thales
 
 Desenvolvedor de software Full Stack e estudante de Engenharia de Software na UFMS.
 Trabalho com rastreamento de frotas e telemetria IoT: recebo dados de GPS e sensores em tempo real e os transformo em
