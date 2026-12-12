@@ -27,6 +27,8 @@ APIs e painéis de operação.
 
 ### Stack
 
+![JavaScript, TypeScript, Go, Java, PHP](https://skillicons.dev/icons?i=js,ts,go,java,php)
+
 - **Linguagens:** JavaScript, TypeScript, Go, Java, PHP
 - **Backend:** Node.js (Fastify), Spring Boot
 - **Frontend:** React, Next.js, Tailwind CSS, Angular
