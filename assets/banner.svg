@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="titulo"
+  font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+  <title id="titulo">Thales Kinjo, desenvolvedor Full Stack: rastreamento de frotas e telemetria IoT</title>
+  <defs>
+    <pattern id="grade" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#1b2230" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="518" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+
+  <!-- barra de título -->
+  <circle cx="34" cy="30" r="6" fill="#f85149"/>
+  <circle cx="56" cy="30" r="6" fill="#d29922"/>
+  <circle cx="78" cy="30" r="6" fill="#3fb950"/>
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17">
+    <text x="104" y="36" fill="#8b949e">~/telemetria</text>
+    <text x="1148" y="36" fill="#3fb950" text-anchor="end">ao vivo</text>
+  </g>
+  <circle cx="1164" cy="30" r="5" fill="#3fb950"/>
+  <path d="M2 60H1198M2 400H1198" stroke="#21262d" stroke-width="2"/>
+
+  <!-- apresentação -->
+  <text x="56" y="128" fill="#3fb950" font-size="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">$ whoami</text>
+  <text x="56" y="204" fill="#e6edf3" font-size="72" font-weight="700">Thales Kinjo</text>
+  <text x="56" y="254" fill="#e6edf3" font-size="28" font-weight="600">Desenvolvedor Full Stack</text>
+  <text x="56" y="296" fill="#8b949e" font-size="24">Rastreamento de frotas e telemetria IoT</text>
+
+  <!-- mapa: trilha de GPS terminando no veículo -->
+  <rect x="736" y="84" width="424" height="292" rx="10" fill="url(#grade)"/>
+  <polyline points="772,336 836,304 884,318 940,256 996,240 1034,186 1096,166" fill="none" stroke="#3fb950" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#0d1117" stroke="#3fb950" stroke-width="2">
+    <circle cx="772" cy="336" r="4"/>
+    <circle cx="836" cy="304" r="4"/>
+    <circle cx="884" cy="318" r="4"/>
+    <circle cx="940" cy="256" r="4"/>
+    <circle cx="996" cy="240" r="4"/>
+    <circle cx="1034" cy="186" r="4"/>
+  </g>
+  <circle cx="1096" cy="166" r="18" fill="#3fb950" fill-opacity="0.18"/>
+  <circle cx="1096" cy="166" r="8" fill="#3fb950"/>
+  <rect x="930" y="90" width="150" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16">
+    <text x="946" y="114" fill="#e6edf3">62 km/h</text>
+    <text x="946" y="136" fill="#8b949e">tanque 78%</text>
+  </g>
+
+  <!-- caminho do dado: do rastreador ao painel -->
+  <g fill="#161b22" stroke="#30363d">
+    <rect x="51" y="440" width="188" height="40" rx="8"/>
+    <rect x="279" y="440" width="144" height="40" rx="8"/>
+    <rect x="463" y="440" width="166" height="40" rx="8"/>
+    <rect x="669" y="440" width="252" height="40" rx="8"/>
+    <rect x="961" y="440" width="188" height="40" rx="8"/>
+  </g>
+  <g fill="#e6edf3" font-size="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+    <text x="145" y="466">GPS · sensores</text>
+    <text x="351" y="466">UDP · MQTT</text>
+    <text x="546" y="466">Node.js · Go</text>
+    <text x="795" y="466">PostgreSQL · PostGIS</text>
+    <text x="1055" y="466">APIs · painéis</text>
+  </g>
+  <g stroke="#3fb950" stroke-width="2" fill="#3fb950">
+    <path d="M247 460H263M431 460H447M637 460H653M929 460H945"/>
+    <path d="M263 454L271 460L263 466ZM447 454L455 460L447 466ZM653 454L661 460L653 466ZM945 454L953 460L945 466Z" stroke="none"/>
+  </g>
+</svg>
